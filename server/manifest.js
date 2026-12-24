@@ -1,5 +1,6 @@
 import { fileURLToPath } from 'node:url';
 import { fetchUsage } from './usage.js';
+import { getUsageLimitsTool } from './tool.js';
 
 // The extension manifest (agent-wrangler docs/extensions.md). `dir` is the repo
 // root so `client`/`styles` resolve inside `<dir>/public/`; for an installed
@@ -97,6 +98,8 @@ export default {
     max: 60,
     step: 1,
   }],
+
+  tools: [getUsageLimitsTool(poller)],
 
   handlers: [
     { type: 'usage-limits-hello', handler: (msg, host) => { poller.hello(host); } },

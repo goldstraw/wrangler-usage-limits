@@ -1,6 +1,6 @@
 {
   "name": "wrangler-usage-limits",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "A bar above the Agent Wrangler board tracking your Claude 5-hour and weekly usage limits, as an installable extension",
