@@ -14,6 +14,10 @@ There's no client slot above the board, so the bar positions itself over `#grid`
 
 Requires host API `^1.15.0` (`board:broadcast`, client `onMessage` and `api.requestBoardRender`).
 
+## For agents
+
+Sessions get a `get_usage_limits` tool. It returns each window's `percentUsed` and `resetsAt`, plus `fetchedAt` and `stale`, from what the extension last fetched. It never calls Anthropic itself. A session already running picks the tool up after Agent Wrangler restarts and the session resumes.
+
 ## Install
 
 In the wrangler's Extensions tab, install from `https://github.com/goldstraw/wrangler-usage-limits.git` and consent to its one capability, `board:broadcast`.
